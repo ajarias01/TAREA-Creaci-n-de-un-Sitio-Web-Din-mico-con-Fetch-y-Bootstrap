@@ -1,0 +1,241 @@
+
+<!-- Header-->
+            <header class="bg-dark">
+                <div id="carouselRDR2" class="carousel slide" data-bs-ride="carousel">
+                    <!-- Indicators -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselRDR2" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselRDR2" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselRDR2" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+
+                    <!-- Slides -->
+                    <div class="carousel-inner">
+                        <!-- Slide 1: Imagen con texto -->
+                        <div class="carousel-item active">
+                            <img src="../public/img/red-dead-redemption-2-62-1280x1024.jpg" class="d-block w-100" alt="Red Dead Redemption 2">
+                            <div class="carousel-caption">
+                                <h1>Red Dead Redemption 2</h1>
+                                <p class="lead">Vive la historia de lealtad, libertad y redención que marcó al Viejo Oeste.</p>
+                                <button class="btn btn-danger">Descárgalo Ahora</button>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2: Video 1 -->
+                        <div class="carousel-item">
+                            <video class="d-block w-100"  autoplay muted loop>
+                                <source src="../public/videos/Gameplay-trailer-rdr2.mp4" type="video/mp4">
+                                Tu navegador no soporta videos HTML5.
+                            </video>
+                            <div class="carousel-caption">
+                                <h3>Acción sin fronteras</h3>
+                                <p>Dispara, cabalga y sobrevive al Viejo Oeste.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3: Video 2 -->
+                        <div class="carousel-item">
+                            <video class="d-block w-100" autoplay muted loop>
+                                <source src="../public/videos/Story-trailer-rdr2.mp4" type="video/mp4">
+                                Tu navegador no soporta videos HTML5.
+                            </video>
+                            <div class="carousel-caption">
+                                <h3>Paisajes Épicos</h3>
+                                <p>Explora la belleza salvaje del Viejo Oeste</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRDR2" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRDR2" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Audio Player -->
+            <div style="position: fixed; top: 20px; right: 20px; z-index: 1000;">
+                <audio id="bgAudio" loop>
+                    <source src="../public/sounds/oh-my-lovely-Daniel-lanois.m4a" type="audio/mp4">
+                </audio>
+                <button id="muteBtn" style="background: #dc3545; color: white; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer;">
+                    🔊
+                </button>
+            </div>
+
+<!-- Screenshots section-->
+            <section class="py-5 bg-dark" id="screenshots">
+                <div class="container px-5 my-5">
+                    <!-- Título de la sección -->
+                    <div class="text-center mb-5">
+                        <h2 class="fw-bolder text-white display-5">Screenshots</h2>
+                        <p class="lead text-white-50">Descubre capturas tomadas por nuestra comunidad de jugadores</p>
+                    </div>
+
+                    <!-- Carrusel de Screenshots -->
+                    <div id="screenshotsCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <!-- Indicators -->
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#screenshotsCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#screenshotsCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#screenshotsCarousel" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#screenshotsCarousel" data-bs-slide-to="3"></button>
+                            <button type="button" data-bs-target="#screenshotsCarousel" data-bs-slide-to="4"></button>
+                        </div>
+
+                        <!-- Slides -->
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="row g-4">
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot1.png" alt="Screenshot 1" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot2.png" alt="Screenshot 2" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot3.png" alt="Screenshot 3" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="row g-4">
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot4.png" alt="Screenshot 4" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot5.png" alt="Screenshot 5" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot6.png" alt="Screenshot 6" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="row g-4">
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot7.png" alt="Screenshot 7" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot8.png" alt="Screenshot 8" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot9.png" alt="Screenshot 9" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="row g-4">
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot10.png" alt="Screenshot 10" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot11.png" alt="Screenshot 11" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <img src="../public/img/RDR2-Screenshot12.png" alt="Screenshot 12" class="img-fluid rounded-3 screenshot-img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Controls -->
+                        <button class="carousel-control-prev" type="button" data-bs-target="#screenshotsCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#screenshotsCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Player Reviews section-->
+            <div class="py-5 section-dark-bg">
+                <div class="container px-5 my-5">
+                    <!-- Título -->
+                    <div class="text-center mb-5">
+                        <h2 class="fw-bolder text-white display-5">Reseñas de Steam</h2>
+                    </div>
+                    
+                    <!-- Reviews Grid -->
+                    <div class="row g-4">
+                        <!-- Review 1 -->
+                        <div class="col-lg-4">
+                            <div class="review-card p-4 h-100">
+                                <div class="text-center mb-3">
+                                    <div class="user-icon mx-auto mb-3">
+                                        <i class="bi bi-person-circle"></i>
+                                    </div>
+                                    <p class="text-white mb-2">Sé que llevo recién pocas horas jugadas, pero este juego es realmente maravilloso, la historia es engancha fácilmente. Pero sobre todo, el ambiente, la música y los sonidos son lo mejor por lejos. Me asombra la cantidad de detalles que están bien pensados y los eventos de los npcs te hacen sentir como si el mundo estuviese realmente vivo. Es uno de los mejores juegos de la historia, merece mucho la pena. :3</p>
+                                    <p class="text-white-50 mb-0">- @Mondongo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 2 -->
+                        <div class="col-lg-4">
+                            <div class="review-card p-4 h-100">
+                                <div class="text-center mb-3">
+                                    <div class="user-icon mx-auto mb-3">
+                                        <i class="bi bi-person-circle"></i>
+                                    </div>
+                                    <p class="text-white mb-2">Red Dead Redemption 2 (RDR2) no es un videojuego; es un testamento, una crónica épica y un drama romántico disfrazado de western de mundo abierto. Rockstar Games ha logrado lo que parecía imposible: superar su propio estándar de excelencia narrativa y técnica, entregando una obra que no solo domina su género, sino que establece un nuevo pináculo de inmersión en la industria.</p>
+                                    <p class="text-white-50 mb-0">- @Pedro Sánchez</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 3 -->
+                        <div class="col-lg-4">
+                            <div class="review-card p-4 h-100">
+                                <div class="text-center mb-3">
+                                    <div class="user-icon mx-auto mb-3">
+                                        <i class="bi bi-person-circle"></i>
+                                    </div>
+                                    <p class="text-white mb-2">MEJOR JUEGO DEL MUNDO. Historia god 10/10, gráficos god 10/10, banda sonora god 10/10, interacción con NPC god 10/10, misiones secundarias god 10/10. Al comienzo arranca lento y la jugabilidad puede parecer difícil, pero ¡seguí jugando! A medida que vas completando misiones, entendés las mecánicas, comprendés las motivaciones del personaje y su mundo. No es solo un juego de vaqueros, es EL JUEGO DE VAQUEROS. 100% recomendado..</p>
+                                    <p class="text-white-50 mb-0">- @Gaburriru</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Need Help section-->
+            <section class="py-5 section-darker-bg">
+                <div class="container px-5">
+                    <div class="text-center">
+                        <h2 class="fw-bolder text-white mb-3">¿Necesita ayuda?</h2>
+                        <p class="text-white-50">
+                            Envíenos un correo a <a href="mailto:ajarias4@espe.edu.ec" class="text-danger text-decoration-none">ajarias4@espe.edu.ec</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+<script>
+const audio = document.getElementById('bgAudio');
+const muteBtn = document.getElementById('muteBtn');
+
+muteBtn.onclick = function() {
+    if (audio.muted) {
+        audio.muted = false;
+        muteBtn.textContent = '🔊';
+    } else {
+        audio.muted = true;
+        muteBtn.textContent = '🔇';
+    }
+}
+
+// Auto play (some browsers block this)
+audio.play().catch(() => {});
+</script>

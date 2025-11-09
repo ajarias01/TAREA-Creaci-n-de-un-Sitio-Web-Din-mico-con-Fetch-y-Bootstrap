@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>Red Dead Redemption 2</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="./public/vendor/templates/assets/logo.png" />
+        <!-- Bootstrap icons-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+        <!-- Bootstrap core CSS-->
+        <link href="./public/vendor/templates/css/styles.css" rel="stylesheet" />
+        <link href="./public/css/estilos.css" rel="stylesheet" />
+    </head>
+    <body class="d-flex flex-column h-100">
+        <main class="flex-shrink-0">
+            <!-- Navigation-->
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                <div class="container px-5">
+                     <a class="navbar-brand d-flex align-items-center" href="index.html" onclick="fn_loadPage(event,'./views/home.html')">
+                        <img src="./public/vendor/templates/assets/logo.png" alt="Logo" class="navbar-logo">
+                        Red Dead Redemption 2
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="./views/home.html" onclick="fn_loadPage(event,this.href)">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="./views/about.html" onclick="fn_loadPage(event,this.href)">Acerca de</a></li>
+                            <li class="nav-item"><a class="nav-link" href="./views/contact.html" onclick="fn_loadPage(event,this.href)">Contacto</a></li>
+                            <li class="nav-item"><a class="nav-link" href="./views/editions.html" onclick="fn_loadPage(event,this.href)">Versiones</a></li>
+                            <li class="nav-item"><a class="nav-link" href="./views/faq.html" onclick="fn_loadPage(event,this.href)">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            
+            <main id="main-content">
+            </main>
+        </main>
+            <!-- Footer-->
+        <footer class="bg-dark py-4 mt-auto">
+            <div class="container px-5">
+                <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+                    <div class="col-auto"><div class="small m-0 text-white">Copyright &copy; TRANE 2025</div></div>
+                    <div class="col-auto">
+                        <a class="link-light small" href="#!">Privacidad</a>
+                        <span class="text-white mx-1">&middot;</span>
+                        <a class="link-light small" href="#!">Términos</a>
+                        <span class="text-white mx-1">&middot;</span>
+                        <a class="link-light small" href="#!">Contacto</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Bootstrap core JS-->
+       <script src="./public/vendor/boostrap/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+        <script src="./public/vendor/templates/js/scripts.js"></script>
+
+<script>
+    function fn_loadPage(event, url) {
+        event.preventDefault();
+        
+        const main = document.getElementById('main-content');
+        fetch(url)
+        .then(response => response.text())
+        .then(request => {
+            main.innerHTML = request;
+            
+            // Reinicializar todos los carruseles después de cargar el contenido
+            const carousels = document.querySelectorAll('.carousel');
+            carousels.forEach(carouselElement => {
+                // Destruir instancia anterior si existe
+                const existingCarousel = bootstrap.Carousel.getInstance(carouselElement);
+                if (existingCarousel) {
+                    existingCarousel.dispose();
+                }
+                // Crear nueva instancia
+                new bootstrap.Carousel(carouselElement, {
+                    interval: 5000,  // Cambia cada 5 segundos
+                    ride: 'carousel'
+                });
+            });
+
+            // Ejecutar scripts que están dentro del contenido cargado
+            const scripts = main.querySelectorAll('script');
+            scripts.forEach(script => {
+                const newScript = document.createElement('script');
+                if (script.src) {
+                    newScript.src = script.src;
+                } else {
+                    newScript.textContent = script.textContent;
+                }
+                document.head.appendChild(newScript);
+                // Remover el script después de ejecutarlo para evitar duplicados
+                setTimeout(() => {
+                    if (document.head.contains(newScript)) {
+                        document.head.removeChild(newScript);
+                    }
+                }, 100);
+            });
+        })
+        .catch(error => {
+            console.error('Error al cargar la página:', error);
+        });
+    }
+</script>
+
+    </body>
+</html>

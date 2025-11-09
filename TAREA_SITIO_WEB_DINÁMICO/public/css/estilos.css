@@ -1,0 +1,415 @@
+/* Contenedor del carrusel */
+#carouselRDR2 {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Altura fija para todos los slides */
+#carouselRDR2 .carousel-item {
+    position: relative;
+    height: 600px;
+}
+
+/* Imágenes del carrusel */
+#carouselRDR2 .carousel-item img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Videos del carrusel */
+#carouselRDR2 .carousel-item video {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Overlay oscuro sobre imágenes y videos */
+#carouselRDR2 .carousel-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.6));
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Contenedor del texto (caption) */
+#carouselRDR2 .carousel-caption {
+    z-index: 2;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 1000px;
+}
+
+/* Título principal del carrusel */
+#carouselRDR2 .carousel-caption h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    color: #ffc107;
+    text-shadow: 3px 3px 8px rgba(0,0,0,0.9), 
+                 0 0 20px rgba(0,0,0,0.8);
+    margin-bottom: 1.5rem;
+    letter-spacing: 2px;
+}
+
+/* Subtítulo del carrusel */
+#carouselRDR2 .carousel-caption p.lead {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #ffffff;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.9),
+                 0 0 15px rgba(0,0,0,0.7);
+    margin-bottom: 2rem;
+}
+
+/* Botón de descarga */
+#carouselRDR2 .btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    padding: 1rem 3rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+}
+
+#carouselRDR2 .btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(220, 53, 69, 0.6);
+}
+
+/* Títulos de los slides de video */
+#carouselRDR2 .carousel-caption h3 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.9),
+                 0 0 15px rgba(0,0,0,0.7);
+    margin-bottom: 0.5rem;
+}
+
+#carouselRDR2 .carousel-caption p {
+    font-size: 1.2rem;
+    color: #f8f9fa;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.9);
+}
+
+/* Indicadores (dots) del carrusel */
+#carouselRDR2 .carousel-indicators {
+    z-index: 3;
+    margin-bottom: 2rem;
+}
+
+#carouselRDR2 .carousel-indicators button {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: rgba(220, 53, 69, 0.5);
+    border: 2px solid #fff;
+    margin: 0 8px;
+    transition: all 0.3s ease;
+}
+
+#carouselRDR2 .carousel-indicators button.active {
+    background-color: #dc3545;
+    width: 16px;
+    height: 16px;
+    box-shadow: 0 0 10px rgba(220, 53, 69, 0.8);
+}
+
+#carouselRDR2 .carousel-indicators button:hover {
+    background-color: #dc3545;
+    transform: scale(1.1);
+}
+
+/* Controles de navegación (flechas) */
+#carouselRDR2 .carousel-control-prev-icon,
+#carouselRDR2 .carousel-control-next-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    padding: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+#carouselRDR2 .carousel-control-prev:hover .carousel-control-prev-icon,
+#carouselRDR2 .carousel-control-next:hover .carousel-control-next-icon {
+    background-color: rgba(220, 53, 69, 0.8);
+    transform: scale(1.1);
+}
+
+/* Responsive - Tablets */
+@media (max-width: 768px) {
+    #carouselRDR2 .carousel-item {
+        height: 450px;
+    }
+    
+    #carouselRDR2 .carousel-item img,
+    #carouselRDR2 .carousel-item video {
+        height: 450px;
+    }
+    
+    #carouselRDR2 .carousel-caption h1 {
+        font-size: 2.5rem;
+    }
+    
+    #carouselRDR2 .carousel-caption p.lead {
+        font-size: 1.1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    #carouselRDR2 .btn-danger {
+        padding: 0.75rem 2rem;
+        font-size: 1rem;
+    }
+}
+
+/* Responsive - Móviles */
+@media (max-width: 576px) {
+    #carouselRDR2 .carousel-item {
+        height: 400px;
+    }
+    
+    #carouselRDR2 .carousel-item img,
+    #carouselRDR2 .carousel-item video {
+        height: 400px;
+    }
+    
+    #carouselRDR2 .carousel-caption h1 {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+    }
+    
+    #carouselRDR2 .carousel-caption p.lead {
+        font-size: 0.95rem;
+        margin-bottom: 1rem;
+    }
+    
+    #carouselRDR2 .btn-danger {
+        padding: 0.6rem 1.5rem;
+        font-size: 0.9rem;
+    }
+    
+    #carouselRDR2 .carousel-caption h3 {
+        font-size: 1.5rem;
+    }
+    
+    #carouselRDR2 .carousel-control-prev-icon,
+    #carouselRDR2 .carousel-control-next-icon {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+}
+
+/* Screenshots Section */
+#screenshots {
+    background-color: #212529;
+}
+
+#screenshotsCarousel {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.screenshot-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.screenshot-img:hover {
+    transform: scale(1.05);
+}
+
+#screenshotsCarousel .carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    margin: 0 6px;
+}
+
+#screenshotsCarousel .carousel-indicators button.active {
+    background-color: #0d6efd;
+}
+
+#screenshotsCarousel .carousel-control-prev-icon,
+#screenshotsCarousel .carousel-control-next-icon {
+    width: 3rem;
+    height: 3rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 50%;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .screenshot-img {
+        height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .screenshot-img {
+        height: 250px;
+        margin-bottom: 1rem;
+    }
+}
+
+/* Players Review Section */
+.review-card {
+    background-color: rgba(33, 37, 41, 0.6);
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    background-color: rgba(33, 37, 41, 0.8);
+}
+
+.user-icon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+.user-icon i {
+    font-size: 3.5rem;
+    color: #6c757d;
+}
+
+.review-card:hover .user-icon {
+    border-color: #dc3545;
+    background-color: rgba(220, 53, 69, 0.1);
+}
+
+.review-card:hover .user-icon i {
+    color: #dc3545;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .review-card {
+        margin-bottom: 1.5rem;
+    }
+    
+    .user-icon {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .user-icon i {
+        font-size: 3rem;
+    }
+}
+
+/* Logo del navbar */
+.navbar-logo {
+    height: 40px;
+    margin-right: 10px;
+}
+
+/* Secciones con backgrounds específicos */
+.section-dark-bg {
+    background-color: #343a40;
+}
+
+.section-darker-bg {
+    background-color: #2b3035;
+}
+
+.section-pricing-dark {
+    background-color: #212529;
+}
+
+/* Gradientes para secciones hero */
+.hero-gradient {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d1b1b 100%);
+}
+
+.cta-gradient {
+    background: linear-gradient(135deg, #dc3545 0%, #8b1538 100%);
+}
+
+.ultimate-header-gradient {
+    background: linear-gradient(45deg, #ffc107, #ff8c00);
+}
+
+/* Iconos grandes para modales */
+.modal-icon-large {
+    font-size: 4rem;
+}
+
+.pricing-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(220, 53, 69, 0.3);
+}
+
+.pricing-img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card-header {
+    position: relative;
+    overflow: hidden;
+}
+
+.overlay-content {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 100%;
+    z-index: 2;
+}
+
+.card-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.7));
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .pricing-img {
+        height: 150px;
+    }
+    
+    .display-5 {
+        font-size: 2rem;
+    }
+}
